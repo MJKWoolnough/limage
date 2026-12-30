@@ -1,4 +1,4 @@
-package limage // import "vimagination.zapto.org/limage"
+package limage
 
 import (
 	"image"

@@ -1,4 +1,4 @@
-package lcolor // import "vimagination.zapto.org/limage/lcolor"
+package lcolor
 
 import "image/color"
 

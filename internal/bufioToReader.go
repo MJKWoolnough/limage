@@ -1,4 +1,4 @@
-package internal // import "vimagination.zapto.org/limage/internal"
+package internal
 
 import (
 	"bufio"

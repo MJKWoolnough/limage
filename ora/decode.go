@@ -1,4 +1,4 @@
-package ora // import "vimagination.zapto.org/limage/ora"
+package ora
 
 import (
 	"archive/zip"
